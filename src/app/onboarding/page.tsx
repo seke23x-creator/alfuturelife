@@ -25,12 +25,12 @@ export default function OnboardingPage() {
   };
 
   const handleFinish = () => {
-    // Na razie zapisujemy w localStorage (później Supabase)
+    // Zapisujemy profil i robimy twarde przekierowanie (pełne odświeżenie)
     localStorage.setItem(
       "alfuturelife_profile",
       JSON.stringify({ name, selectedAreas, goals })
     );
-    router.push("/");
+    window.location.href = "/";
   };
 
   return (
