@@ -15,3 +15,4 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+// force redeploy Thu Dec 31 10:07:05 UTC 2026
