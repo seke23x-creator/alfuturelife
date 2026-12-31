@@ -1,4 +1,3 @@
-import { redirect } from "next/navigation";
 
 // Tymczasowo przekierowujemy na dashboard (route group)
 // W Next.js App Router page w (dashboard) powinien być dostępny na /
