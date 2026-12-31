@@ -30,7 +30,7 @@ export default function OnboardingPage() {
       "alfuturelife_profile",
       JSON.stringify({ name, selectedAreas, goals })
     );
-    window.location.href = "/";
+    window.location.href = window.location.origin + "/";
   };
 
   return (
